@@ -20,7 +20,7 @@ SELECT  *
 
 Note
 
-- avoid OFFSET (slow for later pages)
+- avoid simply using OFFSET (slow for later pages)
 - id is similar to datetime but guaranteed to be unique
 - instead of deleting entries, have an is_deleted flag (helps with handling concurrency issues such as delete/insert during pagination)
   - also including it in the index increases efficiency
