@@ -1,0 +1,20 @@
+1) Instead of _orderService.SubmitOrder calling _paymentService.Charge, and _paymentService.Charge calling orderService.MarkAsPaid, create a higher level CheckoutOrchestrator class.
+
+```C#
+public class CheckoutOrchestrator
+{
+    private readonly IOrderService _orderService;
+    private readonly IPaymentService _paymentService;
+
+    public async Task CheckoutAsync(Order order)
+    {
+        var orderId = await _orderService.Submit(order);
+        var result = await _paymentService.Charge(orderId, order.TotalAmount);
+
+        if (result.Success)
+            await _orderService.MarkAsPaid(orderId);
+        else
+            await _orderService.MarkAsFailed(orderId);
+    }
+}
+```
