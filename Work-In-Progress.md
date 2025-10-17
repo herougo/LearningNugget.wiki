@@ -1,4 +1,4 @@
-1) Instead of _orderService.SubmitOrder calling _paymentService.Charge, and _paymentService.Charge calling orderService.MarkAsPaid, create a higher level CheckoutOrchestrator class.
+1) Instead of _orderService.SubmitOrder calling _paymentService.Charge, and _paymentService.Charge calling _orderService.MarkAsPaid, create a higher level CheckoutOrchestrator class.
 
 ```C#
 public class CheckoutOrchestrator
