@@ -18,3 +18,6 @@ public class CheckoutOrchestrator
     }
 }
 ```
+
+2. Refactoring classes with too many constructor dependencies: https://blog.ploeh.dk/2010/02/02/RefactoringtoAggregateServices/
+Cluster grouped dependencies into another class and use that as a dependency instead.
