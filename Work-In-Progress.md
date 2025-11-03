@@ -22,4 +22,4 @@ public class CheckoutOrchestrator
 2. Refactoring classes with too many constructor dependencies: https://blog.ploeh.dk/2010/02/02/RefactoringtoAggregateServices/
 Cluster grouped dependencies into another class and use that as a dependency instead.
 
-3. Decoupling Redux from your code with hooks: https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-11-useMemo-For-Object-Returns-in-Hooks .
+3. Decoupling Redux from your React code with hooks: https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-11-useMemo-For-Object-Returns-in-Hooks .
