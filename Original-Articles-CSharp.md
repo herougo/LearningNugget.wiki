@@ -1,3 +1,7 @@
+# C#
+
+### 1: Addressing Garbage Collection for Unnecessary Log Calls
+
 Nick Chapsas released a video regarding logger performance issues.
 
 You are doing .NET logging wrong. Let's fix it ([link](https://www.youtube.com/watch?v=bnVfrd3lRv8))
