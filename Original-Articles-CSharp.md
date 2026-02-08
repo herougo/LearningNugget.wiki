@@ -24,3 +24,9 @@ logger.LogInformation2("Hi {}", 0);
 // BAD: new strings need to be created each time
 logger.LogInformation($"Hi {0}");
 ```
+
+Takeaways
+
+- avoid params arguments for log arguments
+- use string templates over custom-built strings
+- for custom-built loggers, use the if block trick mentioned above
