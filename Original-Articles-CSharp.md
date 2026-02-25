@@ -10,7 +10,8 @@ You are doing .NET logging wrong. Let's fix it ([link](https://www.youtube.com/w
 public void LogInformation(string messageTemplate, params obj?[] args);
 public void LogInformation2<T0>(string messageTemplate, T0 arg0);
 
-// BAD: When run 1 million times with log level warning, new arrays need to be created for each call, which significantly impacts garbage collection.
+// BAD: When run 1 million times with log level warning, new arrays need 
+// to be created for each call, which significantly impacts garbage collection.
 logger.LogInformation("Hi {}", 0);
 
 // GOOD: No array creation, no garbage collection issue
